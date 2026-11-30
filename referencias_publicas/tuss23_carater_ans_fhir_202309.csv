@@ -1,0 +1,4 @@
+"carater_operacional","codigo_tuss23","descricao_tuss23","versao_fhir_ans","origem_depara","url_documentacao_ans","conferencia_pacote_tiss_202609"
+"Eletivo","1","Eletivo","202309","DEPARA_CARATER_OPERACIONAL","https://fhir-hm.ans.gov.br/CodeSystem-tuss-23.html","PENDENTE"
+"Urgência","2","Urgência/Emergência","202309","DEPARA_CARATER_OPERACIONAL","https://fhir-hm.ans.gov.br/CodeSystem-tuss-23.html","PENDENTE"
+"Emergência","2","Urgência/Emergência","202309","DEPARA_CARATER_OPERACIONAL","https://fhir-hm.ans.gov.br/CodeSystem-tuss-23.html","PENDENTE"

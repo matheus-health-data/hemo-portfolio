@@ -1,0 +1,22 @@
+# Dados: nunca versionar (sinteticos sao gerados por scripts/gerar_dados_exemplo.R)
+dados_exemplo/
+*.duckdb
+*.duckdb.wal
+*.parquet
+*.txt
+!referencias_publicas/*.sha256
+!referencias_exemplo/*.sha256
+
+# Catalogo TUSS-22 da ANS: publico, mas baixado localmente (ver README)
+referencias_publicas/*.json
+
+# Segredos e referencias controladas reais
+segredos/
+referencias_controladas/
+referencias_privadas/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+renv/library/

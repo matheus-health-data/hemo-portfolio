@@ -1,0 +1,3 @@
+"procedimento_tasy","codigo_tuss_origem","decisao","codigo_tuss_destino","agendamentos","justificativa","responsavel","data_decisao","origem_decisao","situacao"
+"BLOQUEIO DE NERVO PERIFERICO","30912105","CORRIGIR","31602118","2","Bloqueio anestesico registrado com codigo de procedimento cardiologico","Faturamento (exemplo)","2026-10-29","Revisao TUSS de exemplo","DECIDIDO_PENDENTE_HOMOLOGACAO_FORMAL"
+"ANGIOGRAFIA CEREBRAL","40812049","MANTER","40812049","","Codigo conferido; quantidade por vaso nao representada no modelo","Faturamento (exemplo)","2026-10-29","Revisao TUSS de exemplo","DECIDIDO_PENDENTE_HOMOLOGACAO_FORMAL"
